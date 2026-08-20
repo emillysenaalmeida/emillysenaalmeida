@@ -2,7 +2,7 @@
   <img height="150" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExb3VlYXcxc3M5dm5ucWF3NW5kdnN3ZHJ3aHBuaG5ubGtucXZnN2M0MiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/cwAVwuIotHIrrCr2ZT/giphy.gif" />
 </div>
 
-<h1 align="center">Olá! 👋 Eu sou a Speak Now 💜</h1>
+<h1 align="center">Olá! 👋 Eu sou a Emilly 💜</h1>
 
 <h3 align="center">💻 Estudante de Ciência da Computação | Desenvolvedora em formação</h3>
 
