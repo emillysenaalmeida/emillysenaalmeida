@@ -7,7 +7,7 @@
 <h3 align="center">💻 Estudante de Ciência da Computação | Desenvolvedora em formação</h3>
 
 <div align="center">
-  <a href="SEU_LINKEDIN_AQUI">
+  <a href="https://www.linkedin.com/in/emillysenaalmeida/">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="25" alt="linkedin logo" />
   </a>
 </div>
